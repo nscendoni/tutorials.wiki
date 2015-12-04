@@ -1,5 +1,15 @@
 1. Install OUD with support for EUS
-2. Create global user on Database:
+2. Set Env variables and register the database:
+> [oracle@rhel62 ~]$ export ORACLE_HOME=/opt/oracle/product/ora/11.2.0
+> [oracle@rhel62 ~]$ export PATH=$PATH:/opt/oracle/product/ora/11.2.0/bin
+Run `netca`
+Run `dbca`
+3. Check that:
+
+`ldap.ora` file is created
+`sqlnet.ora` file is created
+
+4. Create global user on Database:
 
 > 	[oracle@rhel62 bin]$ sqlplus / as sysdba
 
@@ -26,3 +36,10 @@
 
 
 > 	SQL> quit
+5. Create the mapping:
+
+>eusm createMapping domain_name=OracleDefaultDomain \
+>realm_dn=dc=novartis,dc=com ldap_host=localhost ldap_port=3389 \
+>ldap_user_dn="cn=Directory Manager" ldap_user_password="Welcome1" \
+>map_type="ENTRY" map_dn="uid=scendni1,ou=People,dc=nscendoni,dc=net" \
+>schema="test1"`
