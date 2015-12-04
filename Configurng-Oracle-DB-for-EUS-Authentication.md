@@ -6,7 +6,6 @@
 1. Run `netca`. Both LDAP and LDAPS ports must be specified. Anonymous bind must be enabled. 
 Run `dbca`. Specify the password for the Bind User and the password for the wall that will store that password.
 1. Check that:
-
 `ldap.ora` file is created
 `sqlnet.ora` file is created
 1. Create global user on Database and give some privileges:
@@ -36,7 +35,7 @@ Run `dbca`. Specify the password for the Bind User and the password for the wall
 
 
 				 	SQL> quit
-1. Create the mapping:
+5. Create the mapping:
 
 				[oracle@rhel62 ~]$ eusm createMapping domain_name=OracleDefaultDomain \
 				realm_dn=dc=nscendoni,dc=net ldap_host=localhost ldap_port=3389 \
