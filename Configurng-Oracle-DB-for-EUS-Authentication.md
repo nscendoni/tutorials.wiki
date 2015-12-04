@@ -36,6 +36,7 @@ Run `dbca`
 
 
 > 	SQL> quit
+
 5. Create the mapping:
 
 >eusm createMapping domain_name=OracleDefaultDomain \
