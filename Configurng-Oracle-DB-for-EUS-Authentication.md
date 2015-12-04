@@ -40,7 +40,7 @@ Run `dbca`
 5. Create the mapping:
 
 >eusm createMapping domain_name=OracleDefaultDomain \
->realm_dn=dc=scendoni,dc=net ldap_host=localhost ldap_port=3389 \
+>realm_dn=dc=nscendoni,dc=net ldap_host=localhost ldap_port=3389 \
 >ldap_user_dn="cn=Directory Manager" ldap_user_password="Welcome1" \
 >map_type="ENTRY" map_dn="uid=scendni1,ou=People,dc=nscendoni,dc=net" \
 >schema="test1"`
