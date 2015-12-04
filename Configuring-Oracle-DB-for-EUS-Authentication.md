@@ -4,7 +4,7 @@
 					[oracle@rhel62 ~]$ export ORACLE_HOME=/opt/oracle/product/ora/11.2.0
 					[oracle@rhel62 ~]$ export PATH=$PATH:/opt/oracle/product/ora/11.2.0/bin
 1. Run `netca`. Both LDAP and LDAPS ports must be specified. Anonymous bind must be enabled. 
-Run `dbca`. Specify the password for the Bind User and the password for the wall that will store that password.
+2. Run `dbca`. Specify the password for the Bind User and the password for the wall that will store that password.
 1. Check that:
 `ldap.ora` file is created
 `sqlnet.ora` file is created
