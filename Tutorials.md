@@ -1,1 +1,1 @@
-I'm getting old. Here some notes to not fogot what I'm doing :)
+Here some notes not to forget what I'm doing :)
