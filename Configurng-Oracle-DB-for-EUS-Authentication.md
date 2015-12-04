@@ -1,17 +1,15 @@
 1. Install OUD with support for EUS
-2. Set Env variables and register the database:
+1. Set Env variables and register the database:
 
 					[oracle@rhel62 ~]$ export ORACLE_HOME=/opt/oracle/product/ora/11.2.0
 					[oracle@rhel62 ~]$ export PATH=$PATH:/opt/oracle/product/ora/11.2.0/bin
-
-3. Run `netca`. Both LDAP and LDAPS ports must be specified. Anonymous bind must be enabled. 
+1. Run `netca`. Both LDAP and LDAPS ports must be specified. Anonymous bind must be enabled. 
 Run `dbca`. Specify the password for the Bind User and the password for the wall that will store that password.
-4. Check that:
+1. Check that:
 
 `ldap.ora` file is created
 `sqlnet.ora` file is created
-
-5. Create global user on Database and give some privileges:
+1. Create global user on Database and give some privileges:
 
 				 	[oracle@rhel62 bin]$ sqlplus / as sysdba
 
@@ -38,10 +36,10 @@ Run `dbca`. Specify the password for the Bind User and the password for the wall
 
 
 				 	SQL> quit
-6. Create the mapping:
+1. Create the mapping:
 
 				[oracle@rhel62 ~]$ eusm createMapping domain_name=OracleDefaultDomain \
 				realm_dn=dc=nscendoni,dc=net ldap_host=localhost ldap_port=3389 \
 				ldap_user_dn="cn=Directory Manager" ldap_user_password="Welcome1" \
 				map_type="ENTRY" map_dn="uid=scendni1,ou=People,dc=nscendoni,dc=net" \
-				schema="test1"`
+				schema="test1"
