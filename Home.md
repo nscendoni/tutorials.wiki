@@ -1,1 +1,1 @@
-Welcome to the tutorials wiki!
+Here some notes not to forget what I'm doing :)
