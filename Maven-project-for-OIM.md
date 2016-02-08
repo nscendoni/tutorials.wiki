@@ -1,4 +1,5 @@
 1. Install & configure Apache Maven
+
 				wget http://www.us.apache.org/dist/maven/maven-3/3.3.3/binaries/apache-maven-3.3.3-bin.tar.gz
 				export PATH=/opt/apache-maven-3.3.3/bin:$PATH
 
