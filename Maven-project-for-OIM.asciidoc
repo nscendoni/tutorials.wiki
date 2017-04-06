@@ -17,7 +17,7 @@ vi ~/.m2/settings.xml
 </settings>
 ```
 2. Generate the Maven project:
-
+```
 mvn archetype:generate -DgroupId=com.mycompany.app -DartifactId=my-app -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
 3. Import some required jar to develop for OIM:
 
@@ -28,3 +28,4 @@ mvn install:install-file -Dfile=/opt/oracle/product/fmw/11.1.2/oracle_iam/server
 mvn install:install-file -Dfile=/opt/oracle/product/fmw/11.1.2/oracle_iam/server/client/ext/spring.jar -DgroupId=oracle -DartifactId=spring -Dversion=11.1.2 -Dpackaging=jar
 mvn install:install-file -Dfile=/opt/oracle/product/fmw/11.1.2/oracle_iam/server/client/ext/commons-logging.jar -DgroupId=oracle -DartifactId=common-logging -Dversion=11.1.2 -Dpackaging=jar
 mvn install:install-file -Dfile=/opt/oracle/product/fmw/11.1.2/oracle_iam/server/client/ext/commons-logging.jar -DgroupId=oracle -DartifactId=common-logging -Dversion=11.1.2 -Dpackaging=jar
+```
